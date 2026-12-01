@@ -126,8 +126,8 @@
     "professor_id": 87593,
     "first_name": "Nayelli",
     "last_name": "Manzanarez Gómez",
-    "rating": 8.8649,
-    "num_ratings": 37
+    "rating": 8.6154,
+    "num_ratings": 39
   },
   {
     "code": "1436",
@@ -156,16 +156,16 @@
       {
         "time": "11:00-13:00",
         "days": [
-          3
+          1
         ],
-        "classroom": "I104"
+        "classroom": "Y104"
       },
       {
         "time": "11:00-13:00",
         "days": [
-          1
+          3
         ],
-        "classroom": "Y104"
+        "classroom": "I104"
       }
     ],
     "professor_id": 21806,
@@ -242,16 +242,16 @@
       {
         "time": "11:00-13:00",
         "days": [
-          5
+          3
         ],
-        "classroom": "J205"
+        "classroom": "Y202"
       },
       {
         "time": "11:00-13:00",
         "days": [
-          3
+          5
         ],
-        "classroom": "Y202"
+        "classroom": "J205"
       }
     ],
     "professor_id": 66375,

@@ -780,8 +780,8 @@
     "full_name": "RUBEN HERNANDEZ BUSTAMANTE",
     "first_name": "Rubén",
     "last_name": "Hernández Bustamante",
-    "num_ratings": 68,
-    "rating": 9.7941
+    "num_ratings": 69,
+    "rating": 9.7971
   },
   {
     "id": 63969,
@@ -837,6 +837,14 @@
     "first_name": "Rogelio",
     "last_name": "Torres Cabrera",
     "num_ratings": 8,
+    "rating": 9.75
+  },
+  {
+    "id": 195040,
+    "full_name": "RAUL ALEJANDRO HERNANDEZ MARTINEZ",
+    "first_name": "Raúl Alejandro",
+    "last_name": "Hernández Martínez",
+    "num_ratings": 4,
     "rating": 9.75
   },
   {
@@ -944,14 +952,6 @@
     "rating": 9.6818
   },
   {
-    "id": 161375,
-    "full_name": "JUANA ITZEL HERNANDEZ PEÑA",
-    "first_name": "Juana Itzel",
-    "last_name": "Hernández Peña",
-    "num_ratings": 65,
-    "rating": 9.6769
-  },
-  {
     "id": 71884,
     "full_name": "EDUARDO ALARCON AVILA",
     "first_name": "Eduardo",
@@ -996,14 +996,6 @@
     "full_name": "TAREK HENAINE BRITO",
     "first_name": "Tarek",
     "last_name": "Henaine Brito",
-    "num_ratings": 3,
-    "rating": 9.6667
-  },
-  {
-    "id": 195040,
-    "full_name": "RAUL ALEJANDRO HERNANDEZ MARTINEZ",
-    "first_name": "Raúl Alejandro",
-    "last_name": "Hernández Martínez",
     "num_ratings": 3,
     "rating": 9.6667
   },
@@ -1072,6 +1064,14 @@
     "rating": 9.6563
   },
   {
+    "id": 161375,
+    "full_name": "JUANA ITZEL HERNANDEZ PEÑA",
+    "first_name": "Juana Itzel",
+    "last_name": "Hernández Peña",
+    "num_ratings": 66,
+    "rating": 9.6515
+  },
+  {
     "id": 99840,
     "full_name": "RAUL CANSECO RODAL",
     "first_name": "Raúl",
@@ -1092,14 +1092,6 @@
     "full_name": "JONATHAN ABIMAEL ANAYA GUARNEROS",
     "first_name": "Jonathan Abimael",
     "last_name": "Anaya Guarneros",
-    "num_ratings": 5,
-    "rating": 9.6
-  },
-  {
-    "id": 173568,
-    "full_name": "MARIA EUGENIA BAUTISTA GONZALEZ",
-    "first_name": "María Eugenia",
-    "last_name": "Bautista González",
     "num_ratings": 5,
     "rating": 9.6
   },
@@ -1704,6 +1696,14 @@
     "rating": 9.3333
   },
   {
+    "id": 173568,
+    "full_name": "MARIA EUGENIA BAUTISTA GONZALEZ",
+    "first_name": "María Eugenia",
+    "last_name": "Bautista González",
+    "num_ratings": 6,
+    "rating": 9.3333
+  },
+  {
     "id": 117684,
     "full_name": "VICTOR HUGO FLORES HERNANDEZ",
     "first_name": "Víctor Hugo",
@@ -2140,8 +2140,8 @@
     "full_name": "JOSE CARLOS DELGADO CHONG",
     "first_name": "JOSE CARLOS",
     "last_name": "DELGADO CHONG",
-    "num_ratings": 135,
-    "rating": 9.2
+    "num_ratings": 136,
+    "rating": 9.2059
   },
   {
     "id": 55170,
@@ -2488,20 +2488,20 @@
     "rating": 9.0667
   },
   {
+    "id": 95374,
+    "full_name": "JULIO SERRANO VILLEGAS",
+    "first_name": "JULIO",
+    "last_name": "SERRANO VILLEGAS",
+    "num_ratings": 20,
+    "rating": 9.05
+  },
+  {
     "id": 74731,
     "full_name": "FRANCISCO CUENCA JIMENEZ",
     "first_name": "Francisco",
     "last_name": "Cuenca Jiménez",
     "num_ratings": 24,
     "rating": 9.0417
-  },
-  {
-    "id": 105197,
-    "full_name": "RICARDO ARTURO PINZON AGUIRRE",
-    "first_name": "RICARDO ARTURO",
-    "last_name": "PINZON AGUIRRE",
-    "num_ratings": 41,
-    "rating": 9.0244
   },
   {
     "id": 124388,
@@ -2512,19 +2512,19 @@
     "rating": 9.01
   },
   {
+    "id": 105197,
+    "full_name": "RICARDO ARTURO PINZON AGUIRRE",
+    "first_name": "RICARDO ARTURO",
+    "last_name": "PINZON AGUIRRE",
+    "num_ratings": 42,
+    "rating": 9.0
+  },
+  {
     "id": 64967,
     "full_name": "ANA LUISA ALBERRO LIZON",
     "first_name": "Ana Luisa",
     "last_name": "Alberro Lizon",
     "num_ratings": 23,
-    "rating": 9.0
-  },
-  {
-    "id": 95374,
-    "full_name": "JULIO SERRANO VILLEGAS",
-    "first_name": "JULIO",
-    "last_name": "SERRANO VILLEGAS",
-    "num_ratings": 19,
     "rating": 9.0
   },
   {
@@ -2928,6 +2928,14 @@
     "rating": 9.0
   },
   {
+    "id": 124021,
+    "full_name": "LUIS MIGUEL ESTRADA RAMOS",
+    "first_name": "ING. LUIS MIGUEL",
+    "last_name": "ESTRADA RAMOS",
+    "num_ratings": 23,
+    "rating": 8.9565
+  },
+  {
     "id": 68143,
     "full_name": "MARCO JORGE ALBERTO RODRIGUEZ MARTINEZ",
     "first_name": "Marco Jorge Alberto",
@@ -2992,26 +3000,10 @@
     "rating": 8.9231
   },
   {
-    "id": 124021,
-    "full_name": "LUIS MIGUEL ESTRADA RAMOS",
-    "first_name": "ING. LUIS MIGUEL",
-    "last_name": "ESTRADA RAMOS",
-    "num_ratings": 22,
-    "rating": 8.9091
-  },
-  {
     "id": 80071,
     "full_name": "MARTIN SALINAS VAZQUEZ",
     "first_name": "Martin",
     "last_name": "Salinas Vazquez",
-    "num_ratings": 11,
-    "rating": 8.9091
-  },
-  {
-    "id": 124067,
-    "full_name": "LAURO FERNANDO VAZQUEZ ALBERTO",
-    "first_name": "M.I. LAURO FERNANDO",
-    "last_name": "VAZQUEZ ALBERTO",
     "num_ratings": 11,
     "rating": 8.9091
   },
@@ -3094,14 +3086,6 @@
     "last_name": "Soriano Sánchez",
     "num_ratings": 97,
     "rating": 8.866
-  },
-  {
-    "id": 87593,
-    "full_name": "NAYELLI MANZANAREZ GOMEZ",
-    "first_name": "Nayelli",
-    "last_name": "Manzanarez Gómez",
-    "num_ratings": 37,
-    "rating": 8.8649
   },
   {
     "id": 135652,
@@ -3312,14 +3296,6 @@
     "rating": 8.7794
   },
   {
-    "id": 104858,
-    "full_name": "GUILLERMINA PEREZ DURAN",
-    "first_name": "Ing. Guillermina",
-    "last_name": "Perez Duran",
-    "num_ratings": 27,
-    "rating": 8.7778
-  },
-  {
     "id": 60656,
     "full_name": "ALEJANDRO RODRIGUEZ RODRIGUEZ",
     "first_name": "Alejandro",
@@ -3360,6 +3336,14 @@
     "rating": 8.75
   },
   {
+    "id": 124067,
+    "full_name": "LAURO FERNANDO VAZQUEZ ALBERTO",
+    "first_name": "M.I. LAURO FERNANDO",
+    "last_name": "VAZQUEZ ALBERTO",
+    "num_ratings": 12,
+    "rating": 8.75
+  },
+  {
     "id": 76875,
     "full_name": "RICARDO ALFARO FUENTES",
     "first_name": "Ricardo",
@@ -3390,6 +3374,14 @@
     "last_name": "Garcia Morales",
     "num_ratings": 18,
     "rating": 8.72
+  },
+  {
+    "id": 104858,
+    "full_name": "GUILLERMINA PEREZ DURAN",
+    "first_name": "Ing. Guillermina",
+    "last_name": "Perez Duran",
+    "num_ratings": 28,
+    "rating": 8.7143
   },
   {
     "id": 105202,
@@ -3552,6 +3544,14 @@
     "rating": 8.6522
   },
   {
+    "id": 162118,
+    "full_name": "SANDRA MARCELA ROJAS MONTOYA",
+    "first_name": "Sandra Marcela",
+    "last_name": "Rojas Montoya",
+    "num_ratings": 17,
+    "rating": 8.6471
+  },
+  {
     "id": 70180,
     "full_name": "RAFAEL GUILLERMO SUAREZ NAJERA",
     "first_name": "Rafael Guillermo",
@@ -3608,14 +3608,6 @@
     "rating": 8.6286
   },
   {
-    "id": 162118,
-    "full_name": "SANDRA MARCELA ROJAS MONTOYA",
-    "first_name": "Sandra Marcela",
-    "last_name": "Rojas Montoya",
-    "num_ratings": 16,
-    "rating": 8.625
-  },
-  {
     "id": 135134,
     "full_name": "ISRAEL CASTRO HERRERA",
     "first_name": "israel",
@@ -3654,6 +3646,14 @@
     "last_name": "Morales Nava",
     "num_ratings": 42,
     "rating": 8.619
+  },
+  {
+    "id": 87593,
+    "full_name": "NAYELLI MANZANAREZ GOMEZ",
+    "first_name": "Nayelli",
+    "last_name": "Manzanarez Gómez",
+    "num_ratings": 39,
+    "rating": 8.6154
   },
   {
     "id": 173549,
@@ -4048,14 +4048,6 @@
     "rating": 8.5
   },
   {
-    "id": 181426,
-    "full_name": "MARINA LOPEZ MERLOS",
-    "first_name": "ING. MARINA",
-    "last_name": "LOPEZ MERLOS",
-    "num_ratings": 2,
-    "rating": 8.5
-  },
-  {
     "id": 112721,
     "full_name": "JESUS RAMIREZ ORTEGA",
     "first_name": "Jesus",
@@ -4336,6 +4328,14 @@
     "rating": 8.375
   },
   {
+    "id": 109205,
+    "full_name": "SERGIO QUEZADA GARCIA",
+    "first_name": "Sergio",
+    "last_name": "Quezada Garcia",
+    "num_ratings": 8,
+    "rating": 8.375
+  },
+  {
     "id": 113710,
     "full_name": "LUIS ANGEL SANTAMARIA PADILLA",
     "first_name": "Luis Ángel",
@@ -4376,6 +4376,14 @@
     "rating": 8.3636
   },
   {
+    "id": 124016,
+    "full_name": "LUIS SERGIO DURAN ARENAS",
+    "first_name": "M.I. LUIS SERGIO",
+    "last_name": "DURAN ARENAS",
+    "num_ratings": 50,
+    "rating": 8.36
+  },
+  {
     "id": 158601,
     "full_name": "JOSE LUIS LOPEZ AGUADO MONTES",
     "first_name": "José Luis",
@@ -4412,8 +4420,8 @@
     "full_name": "EDUARDO LOPEZ MOLINA",
     "first_name": "Eduardo",
     "last_name": "López Molina",
-    "num_ratings": 86,
-    "rating": 8.34
+    "num_ratings": 88,
+    "rating": 8.35
   },
   {
     "id": 102615,
@@ -4576,14 +4584,6 @@
     "rating": 8.3333
   },
   {
-    "id": 124016,
-    "full_name": "LUIS SERGIO DURAN ARENAS",
-    "first_name": "M.I. LUIS SERGIO",
-    "last_name": "DURAN ARENAS",
-    "num_ratings": 49,
-    "rating": 8.33
-  },
-  {
     "id": 50095,
     "full_name": "BERTHA LOPEZ NAJERA",
     "first_name": "Bertha",
@@ -4712,6 +4712,14 @@
     "rating": 8.2759
   },
   {
+    "id": 56184,
+    "full_name": "LILIANA FLORES GARCIA",
+    "first_name": "Liliana",
+    "last_name": "Flores Garcia",
+    "num_ratings": 51,
+    "rating": 8.2745
+  },
+  {
     "id": 75933,
     "full_name": "MIGUEL ENRIQUEZ VARGAS",
     "first_name": "Miguel",
@@ -4832,14 +4840,6 @@
     "rating": 8.25
   },
   {
-    "id": 56184,
-    "full_name": "LILIANA FLORES GARCIA",
-    "first_name": "Liliana",
-    "last_name": "Flores Garcia",
-    "num_ratings": 50,
-    "rating": 8.24
-  },
-  {
     "id": 42979,
     "full_name": "JUAN JOSE MEDINA AVILA",
     "first_name": "JUAN JOSE",
@@ -4916,8 +4916,8 @@
     "full_name": "DIEGO ALBERTO ZAVALA GALICIA",
     "first_name": "Diego Alberto",
     "last_name": "Zavala Galicia",
-    "num_ratings": 98,
-    "rating": 8.2143
+    "num_ratings": 99,
+    "rating": 8.2121
   },
   {
     "id": 46438,
@@ -5008,14 +5008,6 @@
     "rating": 8.1795
   },
   {
-    "id": 89815,
-    "full_name": "EDGAR TELLO",
-    "first_name": "Edgar",
-    "last_name": "Tello",
-    "num_ratings": 45,
-    "rating": 8.1778
-  },
-  {
     "id": 79549,
     "full_name": "GENARO MATUS ORTEGA",
     "first_name": "Genaro",
@@ -5030,14 +5022,6 @@
     "last_name": "Rodriguez Garcia",
     "num_ratings": 17,
     "rating": 8.1765
-  },
-  {
-    "id": 20657,
-    "full_name": "MAYVERENA JURADO PINEDA",
-    "first_name": "Mayverena",
-    "last_name": "Jurado Pineda",
-    "num_ratings": 133,
-    "rating": 8.1729
   },
   {
     "id": 58909,
@@ -5088,6 +5072,22 @@
     "rating": 8.1538
   },
   {
+    "id": 58866,
+    "full_name": "MARTHA JOSEFINA FERNANDEZ MARTINEZ",
+    "first_name": "Martha Josefina",
+    "last_name": "Fernández Martínez",
+    "num_ratings": 47,
+    "rating": 8.1489
+  },
+  {
+    "id": 20657,
+    "full_name": "MAYVERENA JURADO PINEDA",
+    "first_name": "Mayverena",
+    "last_name": "Jurado Pineda",
+    "num_ratings": 135,
+    "rating": 8.1481
+  },
+  {
     "id": 30723,
     "full_name": "SERGIO VLADEZ SANCHEZ",
     "first_name": "sergio",
@@ -5112,14 +5112,6 @@
     "rating": 8.1429
   },
   {
-    "id": 109205,
-    "full_name": "SERGIO QUEZADA GARCIA",
-    "first_name": "Sergio",
-    "last_name": "Quezada Garcia",
-    "num_ratings": 7,
-    "rating": 8.1429
-  },
-  {
     "id": 86654,
     "full_name": "CATALINA ROBLEDO",
     "first_name": "Dra. Catalina",
@@ -5134,6 +5126,14 @@
     "last_name": "Martinez Rosas",
     "num_ratings": 45,
     "rating": 8.1333
+  },
+  {
+    "id": 89815,
+    "full_name": "EDGAR TELLO",
+    "first_name": "Edgar",
+    "last_name": "Tello",
+    "num_ratings": 46,
+    "rating": 8.1304
   },
   {
     "id": 67963,
@@ -5206,14 +5206,6 @@
     "last_name": "Dorador González",
     "num_ratings": 9,
     "rating": 8.1111
-  },
-  {
-    "id": 58866,
-    "full_name": "MARTHA JOSEFINA FERNANDEZ MARTINEZ",
-    "first_name": "Martha Josefina",
-    "last_name": "Fernández Martínez",
-    "num_ratings": 46,
-    "rating": 8.1087
   },
   {
     "id": 50295,
@@ -5824,14 +5816,6 @@
     "rating": 7.9697
   },
   {
-    "id": 81587,
-    "full_name": "JAVIER GOMEZ MENDEZ",
-    "first_name": "Javier",
-    "last_name": "Gómez Méndez",
-    "num_ratings": 96,
-    "rating": 7.94
-  },
-  {
     "id": 113701,
     "full_name": "ROCIO ALEJANDRA ALDECO PEREZ",
     "first_name": "Rocío Alejandra",
@@ -5936,12 +5920,12 @@
     "rating": 7.9
   },
   {
-    "id": 118726,
-    "full_name": "REGINA ANAID MARTINEZ LOBATO",
-    "first_name": "Regina Anaid",
-    "last_name": "Martínez Lobato",
-    "num_ratings": 61,
-    "rating": 7.8852
+    "id": 81587,
+    "full_name": "JAVIER GOMEZ MENDEZ",
+    "first_name": "Javier",
+    "last_name": "Gómez Méndez",
+    "num_ratings": 97,
+    "rating": 7.89
   },
   {
     "id": 133581,
@@ -6056,6 +6040,22 @@
     "rating": 7.8462
   },
   {
+    "id": 134609,
+    "full_name": "MOISES MELENDEZ REYES",
+    "first_name": "Moises",
+    "last_name": "Melendez Reyes",
+    "num_ratings": 25,
+    "rating": 7.84
+  },
+  {
+    "id": 118726,
+    "full_name": "REGINA ANAID MARTINEZ LOBATO",
+    "first_name": "Regina Anaid",
+    "last_name": "Martínez Lobato",
+    "num_ratings": 62,
+    "rating": 7.8387
+  },
+  {
     "id": 90577,
     "full_name": "JAIME OCTAVIO GUERRA PULIDO",
     "first_name": "Jaime Octavio",
@@ -6084,6 +6084,14 @@
     "full_name": "JUAN ERIC DURAN PIÑA",
     "first_name": "JUAN ERIC",
     "last_name": "DURAN PIÑA",
+    "num_ratings": 6,
+    "rating": 7.8333
+  },
+  {
+    "id": 190156,
+    "full_name": "JORGE LUIS FLORES ALARCON",
+    "first_name": "Jorge Luis",
+    "last_name": "Flores Alarcón",
     "num_ratings": 6,
     "rating": 7.8333
   },
@@ -6296,14 +6304,6 @@
     "rating": 7.75
   },
   {
-    "id": 134609,
-    "full_name": "MOISES MELENDEZ REYES",
-    "first_name": "Moises",
-    "last_name": "Melendez Reyes",
-    "num_ratings": 24,
-    "rating": 7.75
-  },
-  {
     "id": 79845,
     "full_name": "CARLOS GABRIEL FIGUEROA ALCANTARA",
     "first_name": "Carlos Gabriel",
@@ -6376,14 +6376,6 @@
     "rating": 7.7333
   },
   {
-    "id": 57969,
-    "full_name": "HORTENSIA CABALLERO LOPEZ",
-    "first_name": "Hortensia",
-    "last_name": "Caballero López",
-    "num_ratings": 66,
-    "rating": 7.7273
-  },
-  {
     "id": 112892,
     "full_name": "TATIANA LILIA AVALOS RENDON",
     "first_name": "Tatiana Lilia",
@@ -6422,14 +6414,6 @@
     "last_name": "Valera Orozco",
     "num_ratings": 7,
     "rating": 7.7143
-  },
-  {
-    "id": 93946,
-    "full_name": "ALFREDO ANTONIO AGUILAR CASTILLO",
-    "first_name": "Alfredo Antonio",
-    "last_name": "Aguilar Castillo",
-    "num_ratings": 24,
-    "rating": 7.7083
   },
   {
     "id": 149609,
@@ -6776,6 +6760,14 @@
     "rating": 7.6071
   },
   {
+    "id": 93946,
+    "full_name": "ALFREDO ANTONIO AGUILAR CASTILLO",
+    "first_name": "Alfredo Antonio",
+    "last_name": "Aguilar Castillo",
+    "num_ratings": 25,
+    "rating": 7.6
+  },
+  {
     "id": 85192,
     "full_name": "MARCOS MAURICIO CHAVEZ CANO",
     "first_name": "Marcos Mauricio",
@@ -6974,6 +6966,14 @@
     "last_name": "Peñuñuri Santoyo",
     "num_ratings": 82,
     "rating": 7.5366
+  },
+  {
+    "id": 57969,
+    "full_name": "HORTENSIA CABALLERO LOPEZ",
+    "first_name": "Hortensia",
+    "last_name": "Caballero López",
+    "num_ratings": 69,
+    "rating": 7.5362
   },
   {
     "id": 68082,
@@ -7432,14 +7432,6 @@
     "rating": 7.4286
   },
   {
-    "id": 98184,
-    "full_name": "EDUARDO VALENTIN TALAVERA MOCTEZUMA",
-    "first_name": "Eduardo Valentín",
-    "last_name": "Talavera Moctezuma",
-    "num_ratings": 47,
-    "rating": 7.4255
-  },
-  {
     "id": 43499,
     "full_name": "JOSE LUIS FLORES SILVA",
     "first_name": "Jose luis",
@@ -7512,20 +7504,20 @@
     "rating": 7.4
   },
   {
-    "id": 190156,
-    "full_name": "JORGE LUIS FLORES ALARCON",
-    "first_name": "Jorge Luis",
-    "last_name": "Flores Alarcón",
-    "num_ratings": 5,
-    "rating": 7.4
-  },
-  {
     "id": 142070,
     "full_name": "JOSE ROGELIO VALDES HERRERA",
     "first_name": "JOSE ROGELIO",
     "last_name": "VALDES HERRERA",
     "num_ratings": 5,
     "rating": 7.4
+  },
+  {
+    "id": 98184,
+    "full_name": "EDUARDO VALENTIN TALAVERA MOCTEZUMA",
+    "first_name": "Eduardo Valentín",
+    "last_name": "Talavera Moctezuma",
+    "num_ratings": 48,
+    "rating": 7.3958
   },
   {
     "id": 78480,
@@ -7590,14 +7582,6 @@
     "last_name": "Hernandez Garcia",
     "num_ratings": 19,
     "rating": 7.3684
-  },
-  {
-    "id": 113002,
-    "full_name": "ERIC ADRIAN TEJADA MALPICA",
-    "first_name": "Eric Adrián",
-    "last_name": "Tejada Malpica",
-    "num_ratings": 22,
-    "rating": 7.3636
   },
   {
     "id": 56349,
@@ -7736,6 +7720,14 @@
     "rating": 7.3333
   },
   {
+    "id": 181426,
+    "full_name": "MARINA LOPEZ MERLOS",
+    "first_name": "ING. MARINA",
+    "last_name": "LOPEZ MERLOS",
+    "num_ratings": 3,
+    "rating": 7.3333
+  },
+  {
     "id": 140219,
     "full_name": "MARCO ANTONIO LUQUE GARCIA",
     "first_name": "Marco Antonio",
@@ -7790,6 +7782,14 @@
     "last_name": "Sanginés García",
     "num_ratings": 16,
     "rating": 7.3125
+  },
+  {
+    "id": 68365,
+    "full_name": "MARCO ANTONIO NEGRETE VILLANUEVA",
+    "first_name": "Marco Antonio",
+    "last_name": "Negrete villanueva",
+    "num_ratings": 26,
+    "rating": 7.3077
   },
   {
     "id": 90735,
@@ -7878,14 +7878,6 @@
     "last_name": "VILLEDAS MORALES",
     "num_ratings": 7,
     "rating": 7.2857
-  },
-  {
-    "id": 68365,
-    "full_name": "MARCO ANTONIO NEGRETE VILLANUEVA",
-    "first_name": "Marco Antonio",
-    "last_name": "Negrete villanueva",
-    "num_ratings": 25,
-    "rating": 7.28
   },
   {
     "id": 108894,
@@ -8248,14 +8240,6 @@
     "rating": 7.1667
   },
   {
-    "id": 55058,
-    "full_name": "ERIKA LEYRA TOBILLA",
-    "first_name": "Erika",
-    "last_name": "Leyra Tobilla",
-    "num_ratings": 38,
-    "rating": 7.1579
-  },
-  {
     "id": 102996,
     "full_name": "OCTAVIO ARENAS COVARRUBIAS",
     "first_name": "Octavio",
@@ -8294,6 +8278,14 @@
     "last_name": "Ramos Ayala",
     "num_ratings": 29,
     "rating": 7.1379
+  },
+  {
+    "id": 113002,
+    "full_name": "ERIC ADRIAN TEJADA MALPICA",
+    "first_name": "Eric Adrián",
+    "last_name": "Tejada Malpica",
+    "num_ratings": 23,
+    "rating": 7.1304
   },
   {
     "id": 115336,
@@ -8416,6 +8408,14 @@
     "rating": 7.0667
   },
   {
+    "id": 55058,
+    "full_name": "ERIKA LEYRA TOBILLA",
+    "first_name": "Erika",
+    "last_name": "Leyra Tobilla",
+    "num_ratings": 39,
+    "rating": 7.0513
+  },
+  {
     "id": 141299,
     "full_name": "MARIA FERNANDA CARRISOZA ZAMORA",
     "first_name": "María Fernanda",
@@ -8448,20 +8448,20 @@
     "rating": 7.0313
   },
   {
+    "id": 58547,
+    "full_name": "EDGAR RAYMUNDO LOPEZ TELLEZ",
+    "first_name": "Edgar Raymundo",
+    "last_name": "López Tellez",
+    "num_ratings": 73,
+    "rating": 7.0274
+  },
+  {
     "id": 31038,
     "full_name": "ROLANDO PERALTA PEREZ",
     "first_name": "Rolando",
     "last_name": "Peralta Perez",
     "num_ratings": 78,
     "rating": 7.0256
-  },
-  {
-    "id": 58547,
-    "full_name": "EDGAR RAYMUNDO LOPEZ TELLEZ",
-    "first_name": "Edgar Raymundo",
-    "last_name": "López Tellez",
-    "num_ratings": 72,
-    "rating": 7.0
   },
   {
     "id": 177287,
@@ -9512,14 +9512,6 @@
     "rating": 6.6444
   },
   {
-    "id": 147881,
-    "full_name": "ROSALBA MARTINEZ LOPEZ",
-    "first_name": "Rosalba",
-    "last_name": "Martinez Lopez",
-    "num_ratings": 14,
-    "rating": 6.6429
-  },
-  {
     "id": 66719,
     "full_name": "MIRIAM LEMUS",
     "first_name": "Miriam",
@@ -9596,6 +9588,14 @@
     "full_name": "ROCIO DE LA TORRE SANCHEZ",
     "first_name": "Dra. Rocio",
     "last_name": "de la Torre Sanchez",
+    "num_ratings": 15,
+    "rating": 6.6
+  },
+  {
+    "id": 147881,
+    "full_name": "ROSALBA MARTINEZ LOPEZ",
+    "first_name": "Rosalba",
+    "last_name": "Martinez Lopez",
     "num_ratings": 15,
     "rating": 6.6
   },
@@ -9717,14 +9717,6 @@
     "first_name": "Jesús",
     "last_name": "Vallejo González",
     "num_ratings": 16,
-    "rating": 6.5
-  },
-  {
-    "id": 118946,
-    "full_name": "ALEJANDRO BAEZ MUÑOZ",
-    "first_name": "Alejandro",
-    "last_name": "Baez Muñoz",
-    "num_ratings": 10,
     "rating": 6.5
   },
   {
@@ -9928,11 +9920,11 @@
     "rating": 6.4545
   },
   {
-    "id": 60168,
-    "full_name": "JESUS JAVIER CORTES ROSAS",
-    "first_name": "Jesus Javier",
-    "last_name": "Cortes Rosas",
-    "num_ratings": 55,
+    "id": 118946,
+    "full_name": "ALEJANDRO BAEZ MUÑOZ",
+    "first_name": "Alejandro",
+    "last_name": "Baez Muñoz",
+    "num_ratings": 11,
     "rating": 6.4545
   },
   {
@@ -10006,6 +9998,14 @@
     "last_name": "Victoria Morales",
     "num_ratings": 12,
     "rating": 6.4167
+  },
+  {
+    "id": 60168,
+    "full_name": "JESUS JAVIER CORTES ROSAS",
+    "first_name": "Jesus Javier",
+    "last_name": "Cortes Rosas",
+    "num_ratings": 56,
+    "rating": 6.4107
   },
   {
     "id": 107514,
@@ -10256,14 +10256,6 @@
     "rating": 6.3158
   },
   {
-    "id": 135063,
-    "full_name": "LAURA ADRIANA OROPEZA RAMOS",
-    "first_name": "Laura Adriana",
-    "last_name": "Oropeza Ramos",
-    "num_ratings": 19,
-    "rating": 6.3158
-  },
-  {
     "id": 63626,
     "full_name": "LORENZO OCTAVIO MIRANDA CORDERO",
     "first_name": "Lorenzo Octavio",
@@ -10318,6 +10310,14 @@
     "last_name": "Rivera Ramírez",
     "num_ratings": 7,
     "rating": 6.2857
+  },
+  {
+    "id": 89949,
+    "full_name": "ISMAEL ROMERO OCARANZA",
+    "first_name": "ISMAEL",
+    "last_name": "ROMERO OCARANZA",
+    "num_ratings": 32,
+    "rating": 6.2813
   },
   {
     "id": 51497,
@@ -10608,14 +10608,6 @@
     "rating": 6.1628
   },
   {
-    "id": 89949,
-    "full_name": "ISMAEL ROMERO OCARANZA",
-    "first_name": "ISMAEL",
-    "last_name": "ROMERO OCARANZA",
-    "num_ratings": 31,
-    "rating": 6.1613
-  },
-  {
     "id": 95283,
     "full_name": "ALFONSO MI REYES QUEZADA",
     "first_name": "ALFONSO M.I.",
@@ -10638,6 +10630,14 @@
     "last_name": "Vega González",
     "num_ratings": 13,
     "rating": 6.1538
+  },
+  {
+    "id": 135063,
+    "full_name": "LAURA ADRIANA OROPEZA RAMOS",
+    "first_name": "Laura Adriana",
+    "last_name": "Oropeza Ramos",
+    "num_ratings": 20,
+    "rating": 6.15
   },
   {
     "id": 81491,
@@ -10768,14 +10768,6 @@
     "rating": 6.0909
   },
   {
-    "id": 93401,
-    "full_name": "CESAR PANIAGUA LOVERA",
-    "first_name": "Cesar",
-    "last_name": "Paniagua Lovera",
-    "num_ratings": 24,
-    "rating": 6.0833
-  },
-  {
     "id": 117918,
     "full_name": "JORGE RODRIGUEZ CUEVAS",
     "first_name": "Jorge",
@@ -10877,6 +10869,14 @@
     "first_name": "Gustavo",
     "last_name": "Rojas Coca",
     "num_ratings": 29,
+    "rating": 6.0
+  },
+  {
+    "id": 93401,
+    "full_name": "CESAR PANIAGUA LOVERA",
+    "first_name": "Cesar",
+    "last_name": "Paniagua Lovera",
+    "num_ratings": 25,
     "rating": 6.0
   },
   {
@@ -11764,8 +11764,8 @@
     "full_name": "FATIMA MOUMTADI",
     "first_name": "Fátima",
     "last_name": "Moumtadi",
-    "num_ratings": 54,
-    "rating": 5.5741
+    "num_ratings": 55,
+    "rating": 5.5818
   },
   {
     "id": 112894,
@@ -12276,6 +12276,14 @@
     "full_name": "RICARDO FERAT DURAN",
     "first_name": "Ricardo",
     "last_name": "Ferat Duran",
+    "num_ratings": 3,
+    "rating": 5.3333
+  },
+  {
+    "id": 46187,
+    "full_name": "FEDERICO LAVIELLE",
+    "first_name": "Federico",
+    "last_name": "Lavielle",
     "num_ratings": 3,
     "rating": 5.3333
   },
@@ -13280,14 +13288,6 @@
     "rating": 4.5
   },
   {
-    "id": 46187,
-    "full_name": "FEDERICO LAVIELLE",
-    "first_name": "Federico",
-    "last_name": "Lavielle",
-    "num_ratings": 2,
-    "rating": 4.5
-  },
-  {
     "id": 107294,
     "full_name": "MARUSIA URREA MARIÑO",
     "first_name": "Marusia",
@@ -13656,6 +13656,14 @@
     "rating": 4.0
   },
   {
+    "id": 186614,
+    "full_name": "DIANA RODRIGUEZ BRAVO",
+    "first_name": "Diana",
+    "last_name": "Rodríguez Bravo",
+    "num_ratings": 3,
+    "rating": 4.0
+  },
+  {
     "id": 124069,
     "full_name": "MARTIN CARDENAS SOTO",
     "first_name": "Martín",
@@ -13684,14 +13692,6 @@
     "full_name": "ERNESTO HERNANDEZ MENDIOLA",
     "first_name": "ERNESTO",
     "last_name": "HERNÁNDEZ MENDIOLA",
-    "num_ratings": 2,
-    "rating": 4.0
-  },
-  {
-    "id": 186614,
-    "full_name": "DIANA RODRIGUEZ BRAVO",
-    "first_name": "Diana",
-    "last_name": "Rodríguez Bravo",
     "num_ratings": 2,
     "rating": 4.0
   },

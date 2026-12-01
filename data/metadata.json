@@ -1,43 +1,43 @@
 {
-  "timestamp": "2026-11-24T04:14:54.486129",
+  "timestamp": "2026-12-01T08:54:46.498338",
   "version": "1.0.0",
   "execution_time_seconds": 0.0,
   "total_items": 0,
   "scrapers": {
     "programs": {
       "status": "success",
-      "last_run": "2026-11-24T04:10:58.748398",
-      "execution_time": 5.768981218338013,
+      "last_run": "2026-12-01T08:50:48.803273",
+      "execution_time": 4.685022830963135,
       "items_processed": 15
     },
     "study_plans": {
       "status": "success",
-      "last_run": "2026-11-24T04:11:15.801527",
-      "execution_time": 17.052098989486694,
+      "last_run": "2026-12-01T08:51:06.135815",
+      "execution_time": 17.33116912841797,
       "items_processed": 27
     },
     "courses": {
       "status": "success",
-      "last_run": "2026-11-24T04:11:32.712874",
-      "execution_time": 16.910015106201172,
+      "last_run": "2026-12-01T08:51:22.873945",
+      "execution_time": 16.730742931365967,
       "items_processed": 883
     },
     "labs": {
       "status": "success",
-      "last_run": "2026-11-24T04:11:33.236735",
-      "execution_time": 0.5224053859710693,
+      "last_run": "2026-12-01T08:51:23.459040",
+      "execution_time": 0.5832421779632568,
       "items_processed": 79
     },
     "professors": {
       "status": "success",
-      "last_run": "2026-11-24T04:11:34.273290",
-      "execution_time": 1.0353617668151855,
+      "last_run": "2026-12-01T08:51:24.839145",
+      "execution_time": 1.3784191608428955,
       "items_processed": 1786
     },
     "groups": {
       "status": "success",
-      "last_run": "2026-11-24T04:14:54.486129",
-      "execution_time": 200.21137070655823,
+      "last_run": "2026-12-01T08:54:46.498338",
+      "execution_time": 201.6569037437439,
       "items_processed": 1971
     }
   }

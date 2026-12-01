@@ -56,8 +56,8 @@
     "professor_id": 93401,
     "first_name": "Cesar",
     "last_name": "Paniagua Lovera",
-    "rating": 6.0833,
-    "num_ratings": 24
+    "rating": 6.0,
+    "num_ratings": 25
   },
   {
     "code": "1321",
@@ -130,8 +130,8 @@
     "professor_id": 58547,
     "first_name": "Edgar Raymundo",
     "last_name": "López Tellez",
-    "rating": 7.0,
-    "num_ratings": 72
+    "rating": 7.0274,
+    "num_ratings": 73
   },
   {
     "code": "1321",
@@ -267,16 +267,16 @@
       {
         "time": "11:00-13:00",
         "days": [
-          5
+          3
         ],
-        "classroom": "I306"
+        "classroom": "I301"
       },
       {
         "time": "11:00-13:00",
         "days": [
-          3
+          5
         ],
-        "classroom": "I301"
+        "classroom": "I306"
       }
     ],
     "professor_id": 90179,
@@ -382,8 +382,8 @@
     "professor_id": 98184,
     "first_name": "Eduardo Valentín",
     "last_name": "Talavera Moctezuma",
-    "rating": 7.4255,
-    "num_ratings": 47
+    "rating": 7.3958,
+    "num_ratings": 48
   },
   {
     "code": "1321",
@@ -422,8 +422,8 @@
     "professor_id": 118726,
     "first_name": "Regina Anaid",
     "last_name": "Martínez Lobato",
-    "rating": 7.8852,
-    "num_ratings": 61
+    "rating": 7.8387,
+    "num_ratings": 62
   },
   {
     "code": "1321",
@@ -548,8 +548,8 @@
     "professor_id": 106849,
     "first_name": "Rubén",
     "last_name": "Hernández Bustamante",
-    "rating": 9.7941,
-    "num_ratings": 68
+    "rating": 9.7971,
+    "num_ratings": 69
   },
   {
     "code": "1321",

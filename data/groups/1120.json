@@ -172,16 +172,16 @@
       {
         "time": "15:00-17:00",
         "days": [
-          3
+          5
         ],
-        "classroom": "J211"
+        "classroom": "J208"
       },
       {
         "time": "15:00-17:00",
         "days": [
-          5
+          3
         ],
-        "classroom": "J208"
+        "classroom": "J211"
       }
     ],
     "professor_id": 101573,
@@ -282,8 +282,8 @@
     "professor_id": 161375,
     "first_name": "Juana Itzel",
     "last_name": "Hernández Peña",
-    "rating": 9.6769,
-    "num_ratings": 65
+    "rating": 9.6515,
+    "num_ratings": 66
   },
   {
     "code": "1120",

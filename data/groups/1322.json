@@ -195,8 +195,8 @@
     "professor_id": 66464,
     "first_name": "Diego Alberto",
     "last_name": "Zavala Galicia",
-    "rating": 8.2143,
-    "num_ratings": 98
+    "rating": 8.2121,
+    "num_ratings": 99
   },
   {
     "code": "1322",
@@ -215,8 +215,8 @@
     "professor_id": 105197,
     "first_name": "RICARDO ARTURO",
     "last_name": "PINZON AGUIRRE",
-    "rating": 9.0244,
-    "num_ratings": 41
+    "rating": 9.0,
+    "num_ratings": 42
   },
   {
     "code": "1322",
@@ -281,23 +281,23 @@
       {
         "time": "17:00-19:00",
         "days": [
-          5
+          3
         ],
-        "classroom": "J110"
+        "classroom": "I102"
       },
       {
         "time": "17:00-19:00",
         "days": [
-          3
+          5
         ],
-        "classroom": "I102"
+        "classroom": "J110"
       }
     ],
     "professor_id": 93946,
     "first_name": "Alfredo Antonio",
     "last_name": "Aguilar Castillo",
-    "rating": 7.7083,
-    "num_ratings": 24
+    "rating": 7.6,
+    "num_ratings": 25
   },
   {
     "code": "1322",
@@ -336,7 +336,7 @@
     "professor_id": 105197,
     "first_name": "RICARDO ARTURO",
     "last_name": "PINZON AGUIRRE",
-    "rating": 9.0244,
-    "num_ratings": 41
+    "rating": 9.0,
+    "num_ratings": 42
   }
 ]
