@@ -16,8 +16,8 @@
     "professor_id": 162118,
     "first_name": "Sandra Marcela",
     "last_name": "Rojas Montoya",
-    "rating": 8.6471,
-    "num_ratings": 17
+    "rating": 8.3333,
+    "num_ratings": 18
   },
   {
     "code": "1570",
@@ -142,16 +142,16 @@
       {
         "time": "15:00-17:00",
         "days": [
-          5
+          3
         ],
-        "classroom": "D001"
+        "classroom": "D002"
       },
       {
         "time": "15:00-17:00",
         "days": [
-          3
+          5
         ],
-        "classroom": "D002"
+        "classroom": "D001"
       }
     ]
   },
@@ -172,7 +172,7 @@
     "professor_id": 112892,
     "first_name": "Tatiana Lilia",
     "last_name": "Ávalos Rendón",
-    "rating": 7.72,
-    "num_ratings": 25
+    "rating": 7.8077,
+    "num_ratings": 26
   }
 ]

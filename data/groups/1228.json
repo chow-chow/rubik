@@ -23,17 +23,17 @@
       {
         "time": "07:00-09:00",
         "days": [
-          2,
-          4
+          3
         ],
-        "classroom": "I304"
+        "classroom": "Y101"
       },
       {
         "time": "07:00-09:00",
         "days": [
-          3
+          2,
+          4
         ],
-        "classroom": "Y101"
+        "classroom": "I304"
       }
     ],
     "professor_id": 108359,
@@ -60,8 +60,8 @@
     "professor_id": 114184,
     "first_name": "Fernando",
     "last_name": "Sanchez Rodriguez",
-    "rating": 5.3333,
-    "num_ratings": 33
+    "rating": 5.3824,
+    "num_ratings": 34
   },
   {
     "code": "1228",
@@ -114,8 +114,8 @@
     "professor_id": 66464,
     "first_name": "Diego Alberto",
     "last_name": "Zavala Galicia",
-    "rating": 8.2121,
-    "num_ratings": 99
+    "rating": 8.23,
+    "num_ratings": 100
   },
   {
     "code": "1228",

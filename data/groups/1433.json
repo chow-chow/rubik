@@ -53,16 +53,16 @@
       {
         "time": "07:00-09:00",
         "days": [
-          4
+          2
         ],
-        "classroom": "J207"
+        "classroom": "J205"
       },
       {
         "time": "07:00-09:00",
         "days": [
-          2
+          4
         ],
-        "classroom": "J205"
+        "classroom": "J207"
       }
     ],
     "professor_id": 84710,
@@ -198,16 +198,16 @@
       {
         "time": "13:00-15:00",
         "days": [
-          2
+          4
         ],
-        "classroom": "Y202"
+        "classroom": "J205"
       },
       {
         "time": "13:00-15:00",
         "days": [
-          4
+          2
         ],
-        "classroom": "J205"
+        "classroom": "Y202"
       }
     ],
     "professor_id": 78565,
@@ -293,8 +293,8 @@
     "professor_id": 177290,
     "first_name": "José Rafael",
     "last_name": "González Martínez",
-    "rating": 7.6842,
-    "num_ratings": 19
+    "rating": 7.55,
+    "num_ratings": 20
   },
   {
     "code": "1433",
@@ -313,8 +313,8 @@
     "professor_id": 84413,
     "first_name": "Jorge",
     "last_name": "Ramirez Cruz",
-    "rating": 9.5593,
-    "num_ratings": 59
+    "rating": 9.5667,
+    "num_ratings": 60
   },
   {
     "code": "1433",
@@ -390,16 +390,16 @@
       {
         "time": "19:00-21:00",
         "days": [
-          4
+          2
         ],
-        "classroom": "J110"
+        "classroom": "J205"
       },
       {
         "time": "19:00-21:00",
         "days": [
-          2
+          4
         ],
-        "classroom": "J205"
+        "classroom": "J110"
       }
     ],
     "professor_id": 187334,
@@ -445,7 +445,7 @@
     "professor_id": 195040,
     "first_name": "Raúl Alejandro",
     "last_name": "Hernández Martínez",
-    "rating": 9.75,
-    "num_ratings": 4
+    "rating": 9.8,
+    "num_ratings": 5
   }
 ]

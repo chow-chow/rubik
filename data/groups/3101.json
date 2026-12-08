@@ -122,8 +122,8 @@
     "professor_id": 177290,
     "first_name": "José Rafael",
     "last_name": "González Martínez",
-    "rating": 7.6842,
-    "num_ratings": 19
+    "rating": 7.55,
+    "num_ratings": 20
   },
   {
     "code": "3101",
@@ -322,8 +322,8 @@
     "professor_id": 33621,
     "first_name": "Alicia",
     "last_name": "Pineda Ramirez",
-    "rating": 7.4336,
-    "num_ratings": 113
+    "rating": 7.386,
+    "num_ratings": 114
   },
   {
     "code": "3101",
@@ -532,8 +532,8 @@
     "professor_id": 118726,
     "first_name": "Regina Anaid",
     "last_name": "Martínez Lobato",
-    "rating": 7.8387,
-    "num_ratings": 62
+    "rating": 7.7188,
+    "num_ratings": 64
   },
   {
     "code": "3101",
@@ -553,8 +553,8 @@
     "professor_id": 106849,
     "first_name": "Rubén",
     "last_name": "Hernández Bustamante",
-    "rating": 9.7971,
-    "num_ratings": 69
+    "rating": 9.7917,
+    "num_ratings": 72
   },
   {
     "code": "3101",
@@ -575,7 +575,7 @@
     "first_name": "VERONICA ING",
     "last_name": "GONZALEZ PACHECO",
     "rating": 8.62,
-    "num_ratings": 71
+    "num_ratings": 73
   },
   {
     "code": "3101",
@@ -622,17 +622,17 @@
       {
         "time": "17:00-19:00",
         "days": [
-          3
-        ],
-        "classroom": "I204"
-      },
-      {
-        "time": "17:00-19:00",
-        "days": [
           1,
           5
         ],
         "classroom": "I101"
+      },
+      {
+        "time": "17:00-19:00",
+        "days": [
+          3
+        ],
+        "classroom": "I204"
       }
     ],
     "professor_id": 21252,

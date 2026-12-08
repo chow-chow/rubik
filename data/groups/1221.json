@@ -175,16 +175,16 @@
       {
         "time": "11:00-13:00",
         "days": [
-          1
+          5
         ],
-        "classroom": "J211"
+        "classroom": "J210"
       },
       {
         "time": "11:00-13:00",
         "days": [
-          5
+          1
         ],
-        "classroom": "J210"
+        "classroom": "J211"
       }
     ],
     "professor_id": 84414,
@@ -251,7 +251,7 @@
     "first_name": "VERONICA ING",
     "last_name": "GONZALEZ PACHECO",
     "rating": 8.62,
-    "num_ratings": 71
+    "num_ratings": 73
   },
   {
     "code": "1221",
@@ -385,8 +385,8 @@
     "professor_id": 106849,
     "first_name": "Rubén",
     "last_name": "Hernández Bustamante",
-    "rating": 9.7971,
-    "num_ratings": 69
+    "rating": 9.7917,
+    "num_ratings": 72
   },
   {
     "code": "1221",
